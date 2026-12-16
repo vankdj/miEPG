@@ -49,13 +49,13 @@
 	</programme>
 	<programme start="20261215103700 +0100" stop="20261215145500 +0100" channel="La 1">
     <title>Mañaneros 360 T3 E82</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *2.0/10
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.0/10
 · Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Alberto Fructuoso, Joseba Gast, Juan Lopez-Pastor.
 · Productora: Belén Cruz.</desc>
 	</programme>
-	<programme start="20261215145500 +0100" stop="20261215153000 +0100" channel="La 1">
+	<programme start="20261215145500 +0100" stop="20261215153200 +0100" channel="La 1">
     <title>Telediario 1</title>
     <desc>Información,Informativo | 2014 | *6.2/10
 · El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -63,14 +63,14 @@
 · Presenta: Alejandra Herranz.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261215153000 +0100" stop="20261215153500 +0100" channel="La 1">
+	<programme start="20261215153200 +0100" stop="20261215153700 +0100" channel="La 1">
     <title>Deportes 1</title>
     <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
 · Actualidad deportiva diaria nacional e internacional.
 · País: España
 · Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
 	</programme>
-	<programme start="20261215153500 +0100" stop="20261215154000 +0100" channel="La 1">
+	<programme start="20261215153700 +0100" stop="20261215154000 +0100" channel="La 1">
     <title>El tiempo</title>
     <desc>Información,Meteorología | 2014 | TP | *6.2/10
 · Información sobre la previsión meteorológica de TVE.
@@ -83,13 +83,13 @@
 · Espacio de emisión del informativo de cada centro territorial de TVE.
 · País: España</desc>
 	</programme>
-	<programme start="20261215155000 +0100" stop="20261215175000 +0100" channel="La 1">
+	<programme start="20261215155000 +0100" stop="20261215175800 +0100" channel="La 1">
     <title>Directo al grano T3 E247</title>
     <desc>Entretenimiento,Magacín | 2026 | +16 | *2.0/10
 · Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
 · País: España</desc>
 	</programme>
-	<programme start="20261215175000 +0100" stop="20261215184000 +0100" channel="La 1">
+	<programme start="20261215175800 +0100" stop="20261215184600 +0100" channel="La 1">
     <title>Valle Salvaje T4 E125</title>
     <desc>Series,Telenovela | 2026 | +12
 · Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.
@@ -97,7 +97,7 @@
 · Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.
 · Productora: Bambú Producciones.</desc>
 	</programme>
-	<programme start="20261215184000 +0100" stop="20261215194500 +0100" channel="La 1">
+	<programme start="20261215184600 +0100" stop="20261215194500 +0100" channel="La 1">
     <title>La Promesa T1 E969</title>
     <desc>Series,Drama | 2023 | +12
 · En 1913, una mujer, una venganza y una gran historia de amor.
@@ -105,7 +105,7 @@
 	</programme>
 	<programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La 1">
     <title>Malas lenguas T3 E521</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *2.0/10
 · Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
 · País: España</desc>
 	</programme>
@@ -229,7 +229,7 @@
 	</programme>
 	<programme start="20261216183500 +0100" stop="20261216193500 +0100" channel="La 1">
     <title>La Promesa T1</title>
-    <desc>Series,Drama | 2023 | +12 | *6.8/10
+    <desc>Series,Drama | 2023 | +12 | *6.6/10
 · En 1913, una mujer, una venganza y una gran historia de amor.
 · País: España
 · Dirección: Miguel Conde.
@@ -269,7 +269,7 @@
 	</programme>
 	<programme start="20261216215500 +0100" stop="20261216231500 +0100" channel="La 1">
     <title>La revuelta T3</title>
-    <desc>Entretenimiento,Entrevista | 2026 | +12 | *6.6/10
+    <desc>Entretenimiento,Late Night | 2026 | +12 | *6.6/10
 · David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.
 · País: España
 · Presenta: David Broncano.
@@ -947,6 +947,15 @@
 · MasterChef da una segunda oportunidad a participantes famosos de las ediciones anteriores.
 · País: España</desc>
 	</programme>
+	<programme start="20261222022500 +0100" stop="20261222052500 +0100" channel="La 1">
+    <title>La noche en 24 horas</title>
+    <desc>Información,Informativo | 2018 | *6.2/10
+· Informativo diario nocturno presentado por Marc Sala que ofrece un análisis profundo y plural de la actualidad de la jornada.
+· País: España
+· Presenta: Marc Sala.
+· Dirección: Marc Sala.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
 	<programme start="20261215062900 +0100" stop="20261215064500 +0100" channel="La 2 Super Full HD 8k">
     <title>That's English</title>
     <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
@@ -1048,14 +1057,14 @@
 · Presenta: Rodrigo Vázquez.
 · Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
 	</programme>
-	<programme start="20261215153600 +0100" stop="20261215162500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215153600 +0100" stop="20261215162800 +0100" channel="La 2 Super Full HD 8k">
     <title>Saber y ganar T30 E683</title>
     <desc>Entretenimiento,Concurso | 2026 | TP
 · Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: SILVIA PASCUAL, JESÚS LABORDA, RAÚL MOYA.
 · País: España
 · Dirección: Abigail Schaaff.</desc>
 	</programme>
-	<programme start="20261215162500 +0100" stop="20261215172500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215162800 +0100" stop="20261215172600 +0100" channel="La 2 Super Full HD 8k">
     <title>Eslovenia salvaje</title>
     <desc>Documentales,Naturaleza | 2021 | TP | *6.2/10
 · Eslovenia es una pequeña nación verde situada en el corazón de Europa, cuya diversidad geográfica ha dado lugar a una gran abundancia de fauna y flora.
@@ -1064,20 +1073,20 @@
 · Reparto: Jure Longyka, Michael Manske.
 · Productora: Windrose Pictures, Fotokom.</desc>
 	</programme>
-	<programme start="20261215172500 +0100" stop="20261215175000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215172600 +0100" stop="20261215175200 +0100" channel="La 2 Super Full HD 8k">
     <title>La carrera por la vida: La carrera a ras de suelo: La mantis</title>
     <desc>Documentales,Naturaleza | 2015 | TP | *6.0/10
 · En este episodio analizamos la carrera por la vida a una pequeña escala, que no por pequeña es menos competitiva ni menos cruel. Los insectos reptan por el suelo, saltan y cantan en los árboles y zumban y bailan por el aire.
 · País: Estados Unidos y República Checa
 · Dirección: Max Serio, Bettina Dalton.</desc>
 	</programme>
-	<programme start="20261215175000 +0100" stop="20261215194500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215175200 +0100" stop="20261215195000 +0100" channel="La 2 Super Full HD 8k">
     <title>Malas lenguas T3 E521</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *2.0/10
 · Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
 · País: España</desc>
 	</programme>
-	<programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215195000 +0100" stop="20261215202500 +0100" channel="La 2 Super Full HD 8k">
     <title>Sukha T2 E167</title>
     <desc>Ocio y Aficiones,Salud y bienestar | 2026 | TP
 · Programa cultural y divulgativo SUKHA.
@@ -1338,7 +1347,7 @@
 	</programme>
 	<programme start="20261216194500 +0100" stop="20261216210000 +0100" channel="La 2 Super Full HD 8k">
     <title>Gala Anual del Comité Olímpico Español</title>
-    <desc>Entretenimiento | 2026
+    <desc>Entretenimiento | 2026 | TP
 · Homenaje a personas y entidades que contribuyen al deporte olímpico español.
 · País: España</desc>
 	</programme>
@@ -2609,141 +2618,44 @@
     <title>Cine</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261214012000 +0100" stop="20261214014000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Wywiad z Miroslavem Klose</title>
-    <desc lang="pl">Wywiad z Miroslavem Klose, legendarnym napastnikiem i jednym z najlepszych strzelców w historii mundiali, w którym opowiada o karierze piłkarskiej oraz doświadczeniach zdobywanych dziś jako trener.</desc>
-    <category lang="pl">wywiad</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419772.jpg" />
-  </programme>
-  <programme start="20261214014000 +0100" stop="20261214015500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Ousmane Dembélé - Pierwsze kroki</title>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6789153.jpg" />
-  </programme>
-  <programme start="20261214015500 +0100" stop="20261214024000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Olympique Lyon - Między legendą a teraźniejszością</title>
-    <desc lang="pl">Olympique to jeden z najsłynniejszych klubów we Francji. Jego złota era przypadła na pierwszą dekadę XXI w., kiedy to siedmiokrotnie sięgnął po mistrzostwo Ligue 1. Twórcy przypominają tamte sukcesy.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419736.jpg" />
-  </programme>
-  <programme start="20261214024000 +0100" stop="20261214030000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsze gole Schalke 04</title>
-    <desc lang="pl">Barwy klubu FC Schalke 04 Gelsenkirchhen reprezentowało wielu snajperów, m.in. Klaus Fischer, Ebbe Sand, Kevin Kuranyi. W programie widzowie zobaczą najlepsze gole w historii drużyny z Gelsenkirchen.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
-  </programme>
-  <programme start="20261214030000 +0100" stop="20261214050000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: SS Lazio - AS Roma</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
-  </programme>
-  <programme start="20261214050000 +0100" stop="20261214055000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi napastnicy Bundesligi lat 90</title>
-    <desc lang="pl">Stefan Kuntz, Mario Basler, Fredi Bobic, Ulf Kirsten, Toni Polster i wielu innych zachwycało umiejętnościami w latach 90. W programie przyjrzymy się sylwetkom łowców bramek i najpiękniejszym golom.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261214055000 +0100" stop="20261214063000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi bramkarze Bundesligi lat 90</title>
-    <desc lang="pl">Biografie najlepszych bramkarzy lat 90., którzy zapisali się w historii niemieckiej ekstraklasy. Widzowie poznają życiorysy Olivera Kahna, Gabora Kiraly'a, Jensa Lehmanna czy Dirka Heynena.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6737167.jpg" />
-  </programme>
-  <programme start="20261214063000 +0100" stop="20261214070000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
-  </programme>
-  <programme start="20261214070000 +0100" stop="20261214080000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Dino</title>
-    <desc lang="pl">Historia Hamburgera SV, jednego z najbardziej utytułowanych klubów piłkarskich Bundesligi. Twórcy analizują sezon 2017/2018, kiedy Dinozaury po raz pierwszy spadły z najwyższej klasy rozgrywkowej.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
-  </programme>
-  <programme start="20261214080000 +0100" stop="20261214100000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6973908.jpg" />
-  </programme>
-  <programme start="20261214100000 +0100" stop="20261214120000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: SS Lazio - AS Roma</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
-  </programme>
-  <programme start="20261214120000 +0100" stop="20261214122000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">RB Lipsk</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261214122000 +0100" stop="20261214124000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">VfB Stuttgart</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261214124000 +0100" stop="20261214130000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">TSG Hoffenheim</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261214130000 +0100" stop="20261214150000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga portugalska - mecz: FC Porto - Estrela Amadora</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7029888.jpg" />
-  </programme>
-  <programme start="20261214150000 +0100" stop="20261214154000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Australii</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261214154000 +0100" stop="20261214162000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Chin</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261214162000 +0100" stop="20261214170000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Japonii</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261214170000 +0100" stop="20261214172000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najszybsze gole Bundesligi</title>
-    <desc lang="pl">W tym programie zobaczymy bramki, które padły zaraz po pierwszym gwizdku sędziego. Okazuje się, że w historii Bundesligi gole strzelone w pierwszych sekundach spotkań wcale nie należały do rzadkości.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261214172000 +0100" stop="20261214180000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Ligue1</title>
-    <desc lang="pl">Magazyn sportowy poświęcony rozgrywkom francuskiej Ligue 1. Prezentowane są w nim skróty wszystkich meczów minionego weekendu oraz bramki.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
-    <episode-num system="onscreen">E14</episode-num>
-  </programme>
-  <programme start="20261214180000 +0100" stop="20261214184500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga</title>
-    <desc lang="pl">Najnowsze informacje z boisk niemieckiej ekstraklasy ze szczególnym uwzględnieniem Bayernu Monachium. Relacje z treningów i konferencji prasowych, wywiady z zawodnikami, trenerami i in.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-    <episode-num system="onscreen">E13</episode-num>
-  </programme>
-  <programme start="20261214184500 +0100" stop="20261214192500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Serie A</title>
-    <desc lang="pl">Magazyn poświęcony rozgrywkom ligi włoskiej. Prezentowane są w nim wywiady z zawodnikami, ligowe ciekawostki oraz zapowiedzi meczów z nadchodzącej kolejki.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme start="20261214192500 +0100" stop="20261214214000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: Atalanta BC - Genoa CFC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
-  </programme>
-  <programme start="20261214214000 +0100" stop="20261214235500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: Juventus FC - AC Monza</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6425155.jpg" />
-  </programme>
-  <programme start="20261214235500 +0100" stop="20261215010000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Eleven Top Goals</title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901247.jpg" />
-  </programme>
+	<programme start="20261222025500 +0100" stop="20261222033000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Metrópolis</title>
+    <desc>Ocio y Aficiones,Espectáculo | 2025 | +12 | *6.0/10
+· Programa de cultura sobre los últimos lenguajes artísticos audiovisuales.
+· País: España
+· Dirección: Roberto Domingo, María Pallier.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261222033000 +0100" stop="20261222040000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Conciertos de Radio-3</title>
+    <desc>Música,Concierto | 2026 | +7 | *5.8/10
+· Programa musical que recoge la actuación en directo de algún cantante o grupo.
+· País: España
+· Dirección: Tomás Fernando Flores.</desc>
+	</programme>
+	<programme start="20261222040000 +0100" stop="20261222045500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Las rutas de Ambrosio</title>
+    <desc>Ocio y Aficiones,Cocina | 2022 | TP | *6.2/10
+· Recorrido por la riqueza gastronómica y paisajística de España.
+· País: España
+· Presenta: Verónica Zumalacárregui, Gonzalo D'Ambrosio.
+· Dirección: Javier Jiménez, Nahúm Varas, Jorge Torres-Torres.
+· Guion: Diana Laffond.
+· Productora: Rosa Pérez Roa, Radio Televisión Española (RTVE), Rosa Pérez.</desc>
+	</programme>
+	<programme start="20261222045500 +0100" stop="20261222052000 +0100" channel="La 2 Super Full HD 8k">
+    <title>En tren por Gran Bretaña</title>
+    <desc>Documentales,Viajes | 2018 | TP | *6.0/10
+· Michael Portillo viaja por las redes ferroviarias de Gran Bretaña, Irlanda y la Isla de Man, con una copia de la Guía de Bradshaw de la década de 1840, comparando cómo los diferentes destinos han cambiado desde la época victoriana.
+· País: Reino Unido
+· Presenta: Michael Portillo.</desc>
+	</programme>
+	<programme start="20261222052000 +0100" stop="20261222053000 +0100" channel="La 2 Super Full HD 8k">
+    <title>La 2 express</title>
+    <desc>Entretenimiento | 2019 | TP | *6.0/10
+· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
+· País: España</desc>
+	</programme>
   <programme start="20261215010000 +0100" stop="20261215014000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">GP Confidential</title>
     <desc lang="pl">W programie informacje o gwiazdach najbardziej prestiżowej serii wyścigów samochodowych. Ponadto wypowiedzi kierowców i ludzi związanych z Formułą 1. Twórcy zaglądają z kamerą za kulisy cyklu.</desc>
@@ -3261,13 +3173,12 @@
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6681247.jpg" />
   </programme>
   <programme start="20261218185500 +0100" stop="20261218192500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E2</episode-num>
+    <title lang="pl">Bundesliga Special Show</title>
+    <sub-title lang="pl">Midseason Review</sub-title>
+    <desc lang="pl">Podsumowanie najważniejszych informacji dotyczących jednej z najlepszych lig piłkarskich na świecie - niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+    <episode-num system="onscreen">E10</episode-num>
   </programme>
   <programme start="20261218192500 +0100" stop="20261218214000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Liga włoska - mecz: Frosinone Calcio - SS Lazio</title>
@@ -3435,98 +3346,143 @@
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
-  <programme start="20261214010000 +0100" stop="20261214030000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga francuska - mecz: FC Lorient - Lille OSC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6932965.jpg" />
+  <programme start="20261220012000 +0100" stop="20261220015500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">GP Confidential</title>
+    <desc lang="pl">W programie informacje o gwiazdach najbardziej prestiżowej serii wyścigów samochodowych. Ponadto wypowiedzi kierowców i ludzi związanych z Formułą 1. Twórcy zaglądają z kamerą za kulisy cyklu.</desc>
+    <category lang="pl">magazyn Formuły 1</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6719369.jpg" />
   </programme>
-  <programme start="20261214030000 +0100" stop="20261214034500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Moi bohaterowie</title>
-    <sub-title lang="pl">Joshua Kimmich</sub-title>
+  <programme start="20261220015500 +0100" stop="20261220023000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">Stadion na wyspie</sub-title>
     <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6521733.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
-  <programme start="20261214034500 +0100" stop="20261214042500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Legendy ligi niemieckiej</title>
-    <sub-title lang="pl">Lothar Matthaeus</sub-title>
-    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+  <programme start="20261220023000 +0100" stop="20261220030000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">Oczami sędziego</sub-title>
     <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
-  <programme start="20261214042500 +0100" stop="20261214050000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Birds of paradise</title>
-    <desc lang="pl">Filmowcy i dziennikarze zebrali ciekawostki dotyczące Bundesligi. Każdy znajdzie coś dla siebie, niemiecka liga bowiem to nie tylko sport, ale przedsięwzięcie dotykające różnych dziedzin życia.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
+  <programme start="20261220030000 +0100" stop="20261220050000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: AC Milan - Como 1907</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6565004.jpg" />
   </programme>
-  <programme start="20261214050000 +0100" stop="20261214070000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: Inter Mediolan - Torino FC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
-  </programme>
-  <programme start="20261214070000 +0100" stop="20261214090000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261214090000 +0100" stop="20261214094000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Legendy ligi niemieckiej</title>
-    <sub-title lang="pl">Lothar Matthaeus</sub-title>
-    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
-  </programme>
-  <programme start="20261214094000 +0100" stop="20261214101000 +0100" channel="Eleven Sports 2 Polonia">
+  <programme start="20261220050000 +0100" stop="20261220054000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Legendy Bundesligi</title>
     <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
   </programme>
-  <programme start="20261214101000 +0100" stop="20261214110000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Pierwszy tytuł Kloppa</title>
-    <desc lang="pl">Jürgen Klopp poprowadził Borussię Dortmund do mistrzostwa Bundesligi w sezonie 2010/2011. O sile zespołu stanowiło wówczas trzech Polaków: Robert Lewandowski, Jakub Błaszczykowski i Łukasz Piszczek.</desc>
-    <category lang="pl">film dokumentalny</category>
+  <programme start="20261220054000 +0100" stop="20261220061500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Legendy Bundesligi</title>
+    <sub-title lang="pl">Karl-Heinz Rummenigge</sub-title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+  </programme>
+  <programme start="20261220061500 +0100" stop="20261220063500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsze gole VfL Wolfsburg</title>
+    <desc lang="pl">Edin Dżeko, Grafite, a także Andrzej Juskowiak to tylko trzech wybitnych napastników, którzy zdobywali gole w barwach Wolfsburga. W szeregach tej drużyny występowało bowiem wielu klasowych snajperów.</desc>
+    <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
-  <programme start="20261214110000 +0100" stop="20261214130000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga francuska - mecz: Paris Saint-Germain - Paris FC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6563929.jpg" />
+  <programme start="20261220063500 +0100" stop="20261220070000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsi dryblerzy Bundesligi</title>
+    <desc lang="pl">Napastnicy mijający obrońców niczym slalomowe tyczki to nie tylko domena ligi hiszpańskiej. W historii Bundesligi także nie brakowało snajperów, którzy zasługiwali na miano czarodziejów dryblingu.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
-  <programme start="20261214130000 +0100" stop="20261214150000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
+  <programme start="20261220070000 +0100" stop="20261220080000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Dino</title>
+    <desc lang="pl">Historia Hamburgera SV, jednego z najbardziej utytułowanych klubów piłkarskich Bundesligi. Twórcy analizują sezon 2017/2018, kiedy Dinozaury po raz pierwszy spadły z najwyższej klasy rozgrywkowej.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
-  <programme start="20261214150000 +0100" stop="20261214170000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: Inter Mediolan - Torino FC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
+  <programme start="20261220080000 +0100" stop="20261220100000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: Bayer 04 Leverkusen - Eintracht Frankfurt</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6859519.jpg" />
   </programme>
-  <programme start="20261214170000 +0100" stop="20261214190000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6973908.jpg" />
+  <programme start="20261220100000 +0100" stop="20261220120000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: AS Roma - Juventus FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7047483.jpg" />
   </programme>
-  <programme start="20261214190000 +0100" stop="20261214194500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Australii</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  <programme start="20261220120000 +0100" stop="20261220121500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">RB Lipsk</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
   </programme>
-  <programme start="20261214194500 +0100" stop="20261214202000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Chin - sprint</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  <programme start="20261220121500 +0100" stop="20261220123000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">VfB Stuttgart</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
   </programme>
-  <programme start="20261214202000 +0100" stop="20261214205500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Japonii - sesja kwalifikacyjna</title>
-    <desc lang="pl">Po rundach w Australii i Chinach cykl F1 przenosi się do Kraju Kwitnącej Wiśni. Właśnie w Suzuce zespoły inżynierów będą mogły wdrożyć pierwsze poprawki w silnikach nowych bolidów. Nadziei na odmianę swojego losu upatrują w tym m.in. Lando Norris i Max Verstappen. Mistrz oraz wicemistrz świata na starcie sezonu zostali przyćmieni przez George'a Russella i Kimiego Antonellego. Obaj kierowcy Mercedesa mają już na koncie po jednym wygranym wyścigu. Czy w Japonii umocnią się w czubie klasyfikacji generalnej.</desc>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  <programme start="20261220123000 +0100" stop="20261220124500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">TSG Hoffenheim</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
   </programme>
-  <programme start="20261214205500 +0100" stop="20261214221000 +0100" channel="Eleven Sports 2 Polonia">
+  <programme start="20261220124500 +0100" stop="20261220132500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">Karty Panini</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
+  </programme>
+  <programme start="20261220132500 +0100" stop="20261220153500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: ACF Fiorentina - Bologna FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7002659.jpg" />
+  </programme>
+  <programme start="20261220153500 +0100" stop="20261220155500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Ousmane Dembélé - Pierwsze kroki</title>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6789153.jpg" />
+  </programme>
+  <programme start="20261220155500 +0100" stop="20261220180000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: Torino FC - Cagliari Calcio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6945493.jpg" />
+  </programme>
+  <programme start="20261220180000 +0100" stop="20261220182000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Dramatyczne rzuty karne</title>
+    <desc lang="pl">Rzuty karne w piłce nożnej to ogromne emocje towarzyszące zarówno piłkarzom, jak i kibicom. Szczęście, nerwy ze stali i umiejętności techniczne są potrzebne, by je dobrze wykonywać.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+  </programme>
+  <programme start="20261220182000 +0100" stop="20261220185500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Formuliada</title>
+    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
+    <date>2026</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261220185500 +0100" stop="20261220210000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: Genoa CFC - Udinese Calcio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6956471.jpg" />
+  </programme>
+  <programme start="20261220210000 +0100" stop="20261220214000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901290.jpg" />
+  </programme>
+  <programme start="20261220214000 +0100" stop="20261220234500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: Atalanta BC - SSC Napoli</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
+  </programme>
+  <programme start="20261220234500 +0100" stop="20261221000000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901290.jpg" />
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221012000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Eleven Gol Live</title>
     <desc lang="pl">Dziennikarze i eksperci stacji Eleven Sports podsumowują najciekawsze piłkarskie wydarzenia weekendu.</desc>
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4742982.jpg" />
-  </programme>
-  <programme start="20261214221000 +0100" stop="20261215002000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga portugalska - mecz: SL Benfica - SC Braga</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6900574.jpg" />
-  </programme>
-  <programme start="20261215002000 +0100" stop="20261215010000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
   </programme>
   <programme start="20261215010000 +0100" stop="20261215030000 +0100" channel="Eleven Sports 2 Polonia">
     <title lang="pl">Liga francuska - mecz: Olympique Lyon - Olympique Marsylia</title>
@@ -3617,11 +3573,11 @@
     <title lang="pl">Liga włoska - mecz: Udinese Calcio - Frosinone Calcio</title>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6748137.jpg" />
   </programme>
-  <programme start="20261216070000 +0100" stop="20261216090000 +0100" channel="Eleven Sports 2 Polonia">
+  <programme start="20261216070000 +0100" stop="20261216085500 +0100" channel="Eleven Sports 2 Polonia">
     <title lang="pl">Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium</title>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
   </programme>
-  <programme start="20261216090000 +0100" stop="20261216093500 +0100" channel="Eleven Sports 2 Polonia">
+  <programme start="20261216085500 +0100" stop="20261216093500 +0100" channel="Eleven Sports 2 Polonia">
     <title lang="pl">Legendy Bundesligi</title>
     <sub-title lang="pl">Karl-Heinz Rummenigge</sub-title>
     <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
@@ -4022,83 +3978,115 @@
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
-  <programme start="20261214003000 -0600" stop="20261214010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
+  <programme start="20261220010000 +0100" stop="20261220030000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Puchar Hiszpanii - mecz 1/16 finału: Real Saragossa - FC Barcelona</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6587171.jpg" />
   </programme>
-  <programme start="20261214010000 -0600" stop="20261214013000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
+  <programme start="20261220030000 +0100" stop="20261220035000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Najlepsi obrońcy Bundesligi lat 90</title>
+    <desc lang="pl">Biografie najlepszych obrońców lat 90., którzy zapisali się w historii niemieckiej ekstraklasy. Widzowie poznają życiorysy Mike'a Wernera, Lothara Matthäusa, Thomasa Helmera czy Matthiasa Sammera.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
-  <programme start="20261214013000 -0600" stop="20261214020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
+  <programme start="20261220035000 +0100" stop="20261220050000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Werder Double</title>
+    <desc lang="pl">Twórcy przypominają historyczny sezon Werderu zakończony zdobyciem podwójnej korony: mistrzostwa Bundesligi i Pucharu Niemiec. W rozgrywkach 2003/2004 trenerem zespołu z Bremy był Thomas Schaaf.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
-  <programme start="20261214020000 -0600" stop="20261214023000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
+  <programme start="20261220050000 +0100" stop="20261220070000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga włoska - mecz: AS Roma - Juventus FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7047483.jpg" />
   </programme>
-  <programme start="20261214023000 -0600" stop="20261214030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
+  <programme start="20261220070000 +0100" stop="20261220090000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: 1. FSV Mainz 05 - 1. FC Köln</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6609529.jpg" />
   </programme>
-  <programme start="20261214030000 -0600" stop="20261214033000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
+  <programme start="20261220090000 +0100" stop="20261220093500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy ligi niemieckiej</title>
+    <sub-title lang="pl">Lothar Matthaeus</sub-title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
   </programme>
-  <programme start="20261214033000 -0600" stop="20261214040000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
+  <programme start="20261220093500 +0100" stop="20261220101000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy Bundesligi</title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
   </programme>
-  <programme start="20261214040000 -0600" stop="20261214041500 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Barras de ajuste</title>
+  <programme start="20261220101000 +0100" stop="20261220110000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Pierwszy tytuł Kloppa</title>
+    <desc lang="pl">Jürgen Klopp poprowadził Borussię Dortmund do mistrzostwa Bundesligi w sezonie 2010/2011. O sile zespołu stanowiło wówczas trzech Polaków: Robert Lewandowski, Jakub Błaszczykowski i Łukasz Piszczek.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
-  <programme start="20261214041500 -0600" stop="20261214043000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">RTC</title>
+  <programme start="20261220110000 +0100" stop="20261220130000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Puchar Hiszpanii - mecz 1/16 finału: Real Saragossa - FC Barcelona</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6587171.jpg" />
   </programme>
-  <programme start="20261214043000 -0600" stop="20261214050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
+  <programme start="20261220130000 +0100" stop="20261220150000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: RB Lipsk - Borussia Dortmund</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7047342.jpg" />
   </programme>
-  <programme start="20261214050000 -0600" stop="20261214060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Farmacias Similares</title>
+  <programme start="20261220150000 +0100" stop="20261220154500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Olympique Lyon - Między legendą a teraźniejszością</title>
+    <desc lang="pl">Olympique to jeden z najsłynniejszych klubów we Francji. Jego złota era przypadła na pierwszą dekadę XXI w., kiedy to siedmiokrotnie sięgnął po mistrzostwo Ligue 1. Twórcy przypominają tamte sukcesy.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984456.jpg" />
   </programme>
-  <programme start="20261214060000 -0600" stop="20261214070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
+  <programme start="20261220154500 +0100" stop="20261220162000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Bundesliga Special Show</title>
+    <sub-title lang="pl">Midseason Review; Midseason Review</sub-title>
+    <desc lang="pl">Podsumowanie najważniejszych informacji dotyczących jednej z najlepszych lig piłkarskich na świecie - niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+    <episode-num system="onscreen">E10</episode-num>
   </programme>
-  <programme start="20261214070000 -0600" stop="20261214090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos AM</title>
+  <programme start="20261220162000 +0100" stop="20261220184000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: SC Freiburg - VfB Stuttgart</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6588827.jpg" />
   </programme>
-  <programme start="20261214090000 -0600" stop="20261214110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  <programme start="20261220184000 +0100" stop="20261220190000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Najlepsze gole VfB Stuttgart</title>
+    <desc lang="pl">Widzowie zobaczą najładniejsze gole strzelone przez piłkarzy VfB Stuttgart. W programie nie zabraknie m.in. trafień z sezonu 2006/2007, na zakończenie którego Die Roten zdobyli mistrzostwo Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
-  <programme start="20261214110000 -0600" stop="20261214130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  <programme start="20261220190000 +0100" stop="20261220202000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Podsumowanie sezonu</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
   </programme>
-  <programme start="20261214130000 -0600" stop="20261214140000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
+  <programme start="20261220202000 +0100" stop="20261220224000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: FC Schalke 04 - Borussia Mönchengladbach</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
   </programme>
-  <programme start="20261214140000 -0600" stop="20261214150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
+  <programme start="20261220224000 +0100" stop="20261220231500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuliada</title>
+    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
+    <date>2026</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E2</episode-num>
   </programme>
-  <programme start="20261214150000 -0600" stop="20261214163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al Extremo</title>
+  <programme start="20261220231500 +0100" stop="20261220235000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">AFC Bournemouth - Rossoneri z Wysp</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
-  <programme start="20261214163000 -0600" stop="20261214183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
+  <programme start="20261220235000 +0100" stop="20261221002500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">AJ Auxerre - Małe miasto, wielki klub</title>
+    <desc lang="pl">Opowieść o AJ Auxerre. Klub został założony w 1905 roku w niewielkim mieście w Burgundii. Mimo lokalizacji z dala od metropolii przez lata rzucał wyzwanie tuzom francuskiego futbolu.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984459.jpg" />
   </programme>
-  <programme start="20261214183000 -0600" stop="20261214203000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Exatlón México</title>
-  </programme>
-  <programme start="20261214203000 -0600" stop="20261214223000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">La granja VIP</title>
-  </programme>
-  <programme start="20261214223000 -0600" stop="20261214231500 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos noche</title>
-  </programme>
-  <programme start="20261214231500 -0600" stop="20261214233000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Buenas noches con Anna Lu</title>
-  </programme>
-  <programme start="20261214233000 -0600" stop="20261215003000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Los protagonistas</title>
+  <programme start="20261221002500 +0100" stop="20261221010000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">Karty Panini</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
   <programme start="20261215003000 -0600" stop="20261215010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mis Joyas</title>
@@ -4335,6 +4323,455 @@
     <title lang="es">Buenas noches con Anna Lu</title>
   </programme>
   <programme start="20261217233000 -0600" stop="20261218003000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Los protagonistas</title>
+  </programme>
+  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mis Joyas</title>
+  </programme>
+  <programme start="20261218010000 -0600" stop="20261218013000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218013000 -0600" stop="20261218020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218020000 -0600" stop="20261218023000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218023000 -0600" stop="20261218030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218030000 -0600" stop="20261218033000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218033000 -0600" stop="20261218040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218040000 -0600" stop="20261218041500 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Barras de ajuste</title>
+  </programme>
+  <programme start="20261218041500 -0600" stop="20261218043000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">RTC</title>
+  </programme>
+  <programme start="20261218043000 -0600" stop="20261218050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261218050000 -0600" stop="20261218060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Farmacias Similares</title>
+  </programme>
+  <programme start="20261218060000 -0600" stop="20261218070000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Contigo</title>
+  </programme>
+  <programme start="20261218070000 -0600" stop="20261218090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos AM</title>
+  </programme>
+  <programme start="20261218090000 -0600" stop="20261218110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261218110000 -0600" stop="20261218130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218140000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+  </programme>
+  <programme start="20261218140000 -0600" stop="20261218150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261218150000 -0600" stop="20261218163000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Al Extremo</title>
+  </programme>
+  <programme start="20261218163000 -0600" stop="20261218183000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío</title>
+  </programme>
+  <programme start="20261218183000 -0600" stop="20261218203000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Exatlón México</title>
+  </programme>
+  <programme start="20261218203000 -0600" stop="20261218223000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">La granja VIP</title>
+  </programme>
+  <programme start="20261218223000 -0600" stop="20261218231500 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos noche</title>
+  </programme>
+  <programme start="20261218231500 -0600" stop="20261218233000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Buenas noches con Anna Lu</title>
+  </programme>
+  <programme start="20261218233000 -0600" stop="20261219003000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Los protagonistas</title>
+  </programme>
+	<programme start="20261215153000 +0100" stop="20261215153500 +0100" channel="La 1">
+    <title>Deportes 1</title>
+    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
+· Actualidad deportiva diaria nacional e internacional.
+· País: España
+· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
+	</programme>
+	<programme start="20261215153500 +0100" stop="20261215154000 +0100" channel="La 1">
+    <title>El tiempo</title>
+    <desc>Información,Meteorología | 2014 | TP | *6.2/10
+· Información sobre la previsión meteorológica de TVE.
+· País: España
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261215175000 +0100" stop="20261215184000 +0100" channel="La 1">
+    <title>Valle Salvaje T4 E125</title>
+    <desc>Series,Telenovela | 2026 | +12
+· Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.
+· País: España
+· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.
+· Productora: Bambú Producciones.</desc>
+	</programme>
+	<programme start="20261215184000 +0100" stop="20261215194500 +0100" channel="La 1">
+    <title>La Promesa T1 E969</title>
+    <desc>Series,Drama | 2023 | +12
+· En 1913, una mujer, una venganza y una gran historia de amor.
+· País: España</desc>
+	</programme>
+	<programme start="20261215162500 +0100" stop="20261215172500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Eslovenia salvaje</title>
+    <desc>Documentales,Naturaleza | 2021 | TP | *6.2/10
+· Eslovenia es una pequeña nación verde situada en el corazón de Europa, cuya diversidad geográfica ha dado lugar a una gran abundancia de fauna y flora.
+· País: Eslovenia
+· Dirección: Matej Vranic.
+· Reparto: Jure Longyka, Michael Manske.
+· Productora: Windrose Pictures, Fotokom.</desc>
+	</programme>
+	<programme start="20261215172500 +0100" stop="20261215175000 +0100" channel="La 2 Super Full HD 8k">
+    <title>La carrera por la vida: La carrera a ras de suelo: La mantis</title>
+    <desc>Documentales,Naturaleza | 2015 | TP | *6.0/10
+· En este episodio analizamos la carrera por la vida a una pequeña escala, que no por pequeña es menos competitiva ni menos cruel. Los insectos reptan por el suelo, saltan y cantan en los árboles y zumban y bailan por el aire.
+· País: Estados Unidos y República Checa
+· Dirección: Max Serio, Bettina Dalton.</desc>
+	</programme>
+	<programme start="20261215175000 +0100" stop="20261215194500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Malas lenguas T3 E521</title>
+    <desc>Entretenimiento,Magacín | 2026 | +16
+· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
+· País: España</desc>
+	</programme>
+	<programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Sukha T2 E167</title>
+    <desc>Ocio y Aficiones,Salud y bienestar | 2026 | TP
+· Programa cultural y divulgativo SUKHA.
+· País: España
+· Dirección: Miguel Alarte, Carmen Bergado.
+· Productora: Miguel Prieto.</desc>
+	</programme>
+  <programme start="20261214012000 +0100" stop="20261214014000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Wywiad z Miroslavem Klose</title>
+    <desc lang="pl">Wywiad z Miroslavem Klose, legendarnym napastnikiem i jednym z najlepszych strzelców w historii mundiali, w którym opowiada o karierze piłkarskiej oraz doświadczeniach zdobywanych dziś jako trener.</desc>
+    <category lang="pl">wywiad</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419772.jpg" />
+  </programme>
+  <programme start="20261214014000 +0100" stop="20261214015500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Ousmane Dembélé - Pierwsze kroki</title>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6789153.jpg" />
+  </programme>
+  <programme start="20261214015500 +0100" stop="20261214024000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Olympique Lyon - Między legendą a teraźniejszością</title>
+    <desc lang="pl">Olympique to jeden z najsłynniejszych klubów we Francji. Jego złota era przypadła na pierwszą dekadę XXI w., kiedy to siedmiokrotnie sięgnął po mistrzostwo Ligue 1. Twórcy przypominają tamte sukcesy.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419736.jpg" />
+  </programme>
+  <programme start="20261214024000 +0100" stop="20261214030000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsze gole Schalke 04</title>
+    <desc lang="pl">Barwy klubu FC Schalke 04 Gelsenkirchhen reprezentowało wielu snajperów, m.in. Klaus Fischer, Ebbe Sand, Kevin Kuranyi. W programie widzowie zobaczą najlepsze gole w historii drużyny z Gelsenkirchen.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
+  </programme>
+  <programme start="20261214030000 +0100" stop="20261214050000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: SS Lazio - AS Roma</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
+  </programme>
+  <programme start="20261214050000 +0100" stop="20261214055000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsi napastnicy Bundesligi lat 90</title>
+    <desc lang="pl">Stefan Kuntz, Mario Basler, Fredi Bobic, Ulf Kirsten, Toni Polster i wielu innych zachwycało umiejętnościami w latach 90. W programie przyjrzymy się sylwetkom łowców bramek i najpiękniejszym golom.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+  </programme>
+  <programme start="20261214055000 +0100" stop="20261214063000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsi bramkarze Bundesligi lat 90</title>
+    <desc lang="pl">Biografie najlepszych bramkarzy lat 90., którzy zapisali się w historii niemieckiej ekstraklasy. Widzowie poznają życiorysy Olivera Kahna, Gabora Kiraly'a, Jensa Lehmanna czy Dirka Heynena.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6737167.jpg" />
+  </programme>
+  <programme start="20261214063000 +0100" stop="20261214070000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Podróż do świata Calcio</title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
+  </programme>
+  <programme start="20261214070000 +0100" stop="20261214080000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Dino</title>
+    <desc lang="pl">Historia Hamburgera SV, jednego z najbardziej utytułowanych klubów piłkarskich Bundesligi. Twórcy analizują sezon 2017/2018, kiedy Dinozaury po raz pierwszy spadły z najwyższej klasy rozgrywkowej.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
+  </programme>
+  <programme start="20261214080000 +0100" stop="20261214100000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6973908.jpg" />
+  </programme>
+  <programme start="20261214100000 +0100" stop="20261214120000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: SS Lazio - AS Roma</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
+  </programme>
+  <programme start="20261214120000 +0100" stop="20261214122000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">RB Lipsk</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20261214122000 +0100" stop="20261214124000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">VfB Stuttgart</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20261214124000 +0100" stop="20261214130000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">TSG Hoffenheim</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20261214130000 +0100" stop="20261214150000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga portugalska - mecz: FC Porto - Estrela Amadora</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7029888.jpg" />
+  </programme>
+  <programme start="20261214150000 +0100" stop="20261214154000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Australii</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214154000 +0100" stop="20261214162000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Chin</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214162000 +0100" stop="20261214170000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Japonii</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214170000 +0100" stop="20261214172000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najszybsze gole Bundesligi</title>
+    <desc lang="pl">W tym programie zobaczymy bramki, które padły zaraz po pierwszym gwizdku sędziego. Okazuje się, że w historii Bundesligi gole strzelone w pierwszych sekundach spotkań wcale nie należały do rzadkości.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+  </programme>
+  <programme start="20261214172000 +0100" stop="20261214180000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Ligue1</title>
+    <desc lang="pl">Magazyn sportowy poświęcony rozgrywkom francuskiej Ligue 1. Prezentowane są w nim skróty wszystkich meczów minionego weekendu oraz bramki.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
+    <episode-num system="onscreen">E14</episode-num>
+  </programme>
+  <programme start="20261214180000 +0100" stop="20261214184500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga</title>
+    <desc lang="pl">Najnowsze informacje z boisk niemieckiej ekstraklasy ze szczególnym uwzględnieniem Bayernu Monachium. Relacje z treningów i konferencji prasowych, wywiady z zawodnikami, trenerami i in.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme start="20261214184500 +0100" stop="20261214192500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Serie A</title>
+    <desc lang="pl">Magazyn poświęcony rozgrywkom ligi włoskiej. Prezentowane są w nim wywiady z zawodnikami, ligowe ciekawostki oraz zapowiedzi meczów z nadchodzącej kolejki.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+    <episode-num system="onscreen">E15</episode-num>
+  </programme>
+  <programme start="20261214192500 +0100" stop="20261214214000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: Atalanta BC - Genoa CFC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
+  </programme>
+  <programme start="20261214214000 +0100" stop="20261214235500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: Juventus FC - AC Monza</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6425155.jpg" />
+  </programme>
+  <programme start="20261214235500 +0100" stop="20261215010000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Eleven Top Goals</title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901247.jpg" />
+  </programme>
+  <programme start="20261214010000 +0100" stop="20261214030000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga francuska - mecz: FC Lorient - Lille OSC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6932965.jpg" />
+  </programme>
+  <programme start="20261214030000 +0100" stop="20261214034500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Moi bohaterowie</title>
+    <sub-title lang="pl">Joshua Kimmich</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6521733.jpg" />
+  </programme>
+  <programme start="20261214034500 +0100" stop="20261214042500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy ligi niemieckiej</title>
+    <sub-title lang="pl">Lothar Matthaeus</sub-title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+  </programme>
+  <programme start="20261214042500 +0100" stop="20261214050000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Birds of paradise</title>
+    <desc lang="pl">Filmowcy i dziennikarze zebrali ciekawostki dotyczące Bundesligi. Każdy znajdzie coś dla siebie, niemiecka liga bowiem to nie tylko sport, ale przedsięwzięcie dotykające różnych dziedzin życia.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
+  </programme>
+  <programme start="20261214050000 +0100" stop="20261214070000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga włoska - mecz: Inter Mediolan - Torino FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
+  </programme>
+  <programme start="20261214070000 +0100" stop="20261214090000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20261214090000 +0100" stop="20261214094000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy ligi niemieckiej</title>
+    <sub-title lang="pl">Lothar Matthaeus</sub-title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+  </programme>
+  <programme start="20261214094000 +0100" stop="20261214101000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy Bundesligi</title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+  </programme>
+  <programme start="20261214101000 +0100" stop="20261214110000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Pierwszy tytuł Kloppa</title>
+    <desc lang="pl">Jürgen Klopp poprowadził Borussię Dortmund do mistrzostwa Bundesligi w sezonie 2010/2011. O sile zespołu stanowiło wówczas trzech Polaków: Robert Lewandowski, Jakub Błaszczykowski i Łukasz Piszczek.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
+  </programme>
+  <programme start="20261214110000 +0100" stop="20261214130000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga francuska - mecz: Paris Saint-Germain - Paris FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6563929.jpg" />
+  </programme>
+  <programme start="20261214130000 +0100" stop="20261214150000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
+  </programme>
+  <programme start="20261214150000 +0100" stop="20261214170000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga włoska - mecz: Inter Mediolan - Torino FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
+  </programme>
+  <programme start="20261214170000 +0100" stop="20261214190000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6973908.jpg" />
+  </programme>
+  <programme start="20261214190000 +0100" stop="20261214194500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Australii</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214194500 +0100" stop="20261214202000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Chin - sprint</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214202000 +0100" stop="20261214205500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Japonii - sesja kwalifikacyjna</title>
+    <desc lang="pl">Po rundach w Australii i Chinach cykl F1 przenosi się do Kraju Kwitnącej Wiśni. Właśnie w Suzuce zespoły inżynierów będą mogły wdrożyć pierwsze poprawki w silnikach nowych bolidów. Nadziei na odmianę swojego losu upatrują w tym m.in. Lando Norris i Max Verstappen. Mistrz oraz wicemistrz świata na starcie sezonu zostali przyćmieni przez George'a Russella i Kimiego Antonellego. Obaj kierowcy Mercedesa mają już na koncie po jednym wygranym wyścigu. Czy w Japonii umocnią się w czubie klasyfikacji generalnej.</desc>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214205500 +0100" stop="20261214221000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Eleven Gol Live</title>
+    <desc lang="pl">Dziennikarze i eksperci stacji Eleven Sports podsumowują najciekawsze piłkarskie wydarzenia weekendu.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4742982.jpg" />
+  </programme>
+  <programme start="20261214221000 +0100" stop="20261215002000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga portugalska - mecz: SL Benfica - SC Braga</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6900574.jpg" />
+  </programme>
+  <programme start="20261215002000 +0100" stop="20261215010000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261216090000 +0100" stop="20261216093500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy Bundesligi</title>
+    <sub-title lang="pl">Karl-Heinz Rummenigge</sub-title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+  </programme>
+  <programme start="20261214003000 -0600" stop="20261214010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261214010000 -0600" stop="20261214013000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261214013000 -0600" stop="20261214020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261214020000 -0600" stop="20261214023000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261214023000 -0600" stop="20261214030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261214030000 -0600" stop="20261214033000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261214033000 -0600" stop="20261214040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261214040000 -0600" stop="20261214041500 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Barras de ajuste</title>
+  </programme>
+  <programme start="20261214041500 -0600" stop="20261214043000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">RTC</title>
+  </programme>
+  <programme start="20261214043000 -0600" stop="20261214050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Inova</title>
+  </programme>
+  <programme start="20261214050000 -0600" stop="20261214060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Farmacias Similares</title>
+  </programme>
+  <programme start="20261214060000 -0600" stop="20261214070000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Contigo</title>
+  </programme>
+  <programme start="20261214070000 -0600" stop="20261214090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos AM</title>
+  </programme>
+  <programme start="20261214090000 -0600" stop="20261214110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261214110000 -0600" stop="20261214130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261214130000 -0600" stop="20261214140000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+  </programme>
+  <programme start="20261214140000 -0600" stop="20261214150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261214150000 -0600" stop="20261214163000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Al Extremo</title>
+  </programme>
+  <programme start="20261214163000 -0600" stop="20261214183000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío</title>
+  </programme>
+  <programme start="20261214183000 -0600" stop="20261214203000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Exatlón México</title>
+  </programme>
+  <programme start="20261214203000 -0600" stop="20261214223000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">La granja VIP</title>
+  </programme>
+  <programme start="20261214223000 -0600" stop="20261214231500 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos noche</title>
+  </programme>
+  <programme start="20261214231500 -0600" stop="20261214233000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Buenas noches con Anna Lu</title>
+  </programme>
+  <programme start="20261214233000 -0600" stop="20261215003000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Los protagonistas</title>
   </programme>
 	<programme start="20261214075000 +0100" stop="20261214103500 +0100" channel="La 1">
@@ -9088,102 +9525,6 @@
   <programme start="20261210000000 -0600" stop="20261210003000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Los protagonistas</title>
   </programme>
-	<programme start="20261208074900 +0100" stop="20261208103500 +0100" channel="La 1">
-    <title>La hora de La 1: La hora de la actualidad T10 E242</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.6/10
-· Magazine matinal en el que se reúne información de actualidad.
-· País: España
-· Dirección: Miguel Román.</desc>
-	</programme>
-	<programme start="20261208103500 +0100" stop="20261208145500 +0100" channel="La 1">
-    <title>Mañaneros 360 T3 E77</title>
-    <desc>Información,Informativo | 2026 | +16 | *6.8/10
-· Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
-· País: España
-· Dirección: Alberto Fructuoso, Joseba Gast, Juan Lopez-Pastor.
-· Productora: Belén Cruz.</desc>
-	</programme>
-	<programme start="20261208145500 +0100" stop="20261208154600 +0100" channel="La 1">
-    <title>Telediario 1</title>
-    <desc>Información,Informativo | 2014 | *6.2/10
-· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
-· País: España
-· Presenta: Alejandra Herranz.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208154600 +0100" stop="20261208155500 +0100" channel="La 1">
-    <title>Deportes 1</title>
-    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
-· Actualidad deportiva diaria nacional e internacional.
-· País: España
-· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
-	</programme>
-	<programme start="20261208155500 +0100" stop="20261208173900 +0100" channel="La 1">
-    <title>Ocean's 8</title>
-    <desc>Cine,Acción | 2018 | +7 | *7.0/10
-· Tras cinco años en la cárcel, Debbie Ocean consigue la libertad condicional con una sola idea en la mente: robar el Toussaint, un collar de diamantes de Cartier valorado en 150 millones de dólares.
-· País: Estados Unidos
-· Dirección: Gary Ross.
-· Reparto: Sandra Bullock, Cate Blanchett, Anne Hathaway, Mindy Kaling, Sas Goldberg, Sarah Paulson.
-· Guion: George Clayton Johnson, Gary Ross, Olivia Milch.
-· Música: Daniel Pemberton.
-· Producción: Steven Soderbergh, Susan Ekins.
-· Productora: Warner Bros. Pictures, Village Roadshow Pictures, Rahway Road, Smokehouse Pictures, Michael Tadross, Bruce Berman.</desc>
-	</programme>
-	<programme start="20261208173900 +0100" stop="20261208192500 +0100" channel="La 1">
-    <title>Miss Agente Especial 2: Armada y fabulosa</title>
-    <desc>Cine,Comedia | 2005 | +12 | *6.2/10
-· Tras hacerse famosa salvando un concurso de belleza, Gracie Hart pasa más tiempo en la peluquería que en el campo de tiro. Cuando secuestran a sus amigas Cheryl y Emcee en Las Vegas, Gracie vuelve a la acción para salvarlas.
-· País: Estados Unidos
-· Dirección: John Pasquin.
-· Reparto: Sandra Bullock, Regina King, William Shatner, Enrique Murciano, Ernie Hudson, Diedrich Bader, Heather Burns, Treat Williams, Abraham Benrubi, Lusia Strus, Nick Offerman, Emilio Giandomenico, Rachel Smith.
-· Guion: Marc Lawrence, Mark Lawrence Miller.
-· Música: John Van Tongeren.
-· Producción: Sandra Bullock, Marc Lawrence.
-· Productora: Castle Rock Entertainment, Village Roadshow Pictures, Fortis Films Productions.</desc>
-	</programme>
-	<programme start="20261208192500 +0100" stop="20261208205500 +0100" channel="La 1">
-    <title>El novio de mi madre</title>
-    <desc>Cine,Comedia romántica | 2007 | +12 | *6.2/10
-· Rosie es una madre divorciada de 40 años que vive en Los Ángeles. Su vida no le está yendo exactamente como había planeado: la serie de televisión que guioniza tiene serios problemas y su situación personal es un desastre.
-· País: Estados Unidos
-· Dirección: Amy Heckerling.
-· Reparto: Michelle Pfeiffer, Paul Rudd, Saoirse Ronan, Graham Norton, Stacey Dash, Doña Croll, Fred Willard, Peter Polycarpou, Jon Lovitz, Mackenzie Crook, Sarah Alexander, J-Rock, Tracey Ullman, Chike Chan, Ben Bennett, Rory Copus.
-· Guion: Amy Heckerling.
-· Música: Mike Hedges.
-· Producción: Alan Latham, Philippe Martinez, Cerise Hallam Larkin.
-· Productora: Bauer Martinez Studios, Scott Rudin Productions, I Could Never Ltd, Cerise Hallam Larkin, Elie Samaha, David Gorton.</desc>
-	</programme>
-	<programme start="20261208205500 +0100" stop="20261208215000 +0100" channel="La 1">
-    <title>Telediario 2</title>
-    <desc>Información,Informativo | 2021 | *6.2/10
-· Cientos de profesionales de TVE salen cada día a la calle en busca de noticias. El resultado, un completo repaso a la actualidad nacional e internacional conducido por Pepa Bueno. También hay espacio para la parcela deportiva.
-· País: España
-· Presenta: Pepa Bueno, Carlos Franganillo Hernández.
-· Dirección: Germán Sancho.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208215000 +0100" stop="20261208215500 +0100" channel="La 1">
-    <title>Deportes 2</title>
-    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
-· Actualidad deportiva diaria nacional e internacional.
-· País: España
-· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
-	</programme>
-	<programme start="20261208215500 +0100" stop="20261208231500 +0100" channel="La 1">
-    <title>La revuelta T3 E367</title>
-    <desc>Entretenimiento,Variedades | 2026 | +12 | *6.0/10
-· David Broncano y su equipo reciben a todo tipo de personalidades en este irreverente programa en el que el público es protagonista.
-· País: España
-· Productora: Lydia Cerrudo.</desc>
-	</programme>
-	<programme start="20261208231500 +0100" stop="20261209002500 +0100" channel="La 1">
-    <title>La cena de los idiotas T1 · Lo que la fama esconde</title>
-    <desc>Entretenimiento,Variedades | 2026 | +7 | *6.0/10
-· Privilegios, presiones, sacrificios¿Gonzalo Miró reúne a Mar Flores, María José Suárez, Mario Vaquerizo y Grison para descubrir lo que la fama esconde.
-· País: España
-· Guion: Miguel Ángel Hernández Arango.</desc>
-	</programme>
 	<programme start="20261209002500 +0100" stop="20261209014000 +0100" channel="La 1">
     <title>La cena de los idiotas T1 · 70 años de la TV en España</title>
     <desc>Entretenimiento,Variedades | 2026 | +7 | *7.6/10
@@ -9378,205 +9719,6 @@
     <desc>Información,Informativo | 2021 | *6.2/10
 · Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.
 · País: España</desc>
-	</programme>
-	<programme start="20261208063000 +0100" stop="20261208064400 +0100" channel="La 2 Super Full HD 8k">
-    <title>That's English</title>
-    <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
-· Programa divulgativo que ofrece un curso de inglés a distancia.
-· País: España
-· Dirección: Andrew Morgan.</desc>
-	</programme>
-	<programme start="20261208064400 +0100" stop="20261208065800 +0100" channel="La 2 Super Full HD 8k">
-    <title>That's English</title>
-    <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
-· Programa divulgativo que ofrece un curso de inglés a distancia.
-· País: España
-· Dirección: Andrew Morgan.</desc>
-	</programme>
-	<programme start="20261208065800 +0100" stop="20261208070600 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
-	</programme>
-	<programme start="20261208070600 +0100" stop="20261208073200 +0100" channel="La 2 Super Full HD 8k">
-    <title>Pueblo de Dios</title>
-    <desc>Cultural/Educativo,Religión | 1982 | TP | *6.2/10
-· Programa religioso que ofrece reportajes sobre el trabajo que realizan ONG en Sudamérica.
-· País: España
-· Dirección: Antonio Montero, Julián Del Olmo.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208073200 +0100" stop="20261208080000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Arqueomanía: El robo de Aratis</title>
-    <desc>Documentales,Historia | 2023 | TP | *6.0/10
-· Manuel Pimentel se centra en la recuperación de un gran expolio: el de la colección de los cascos celtibéricos de Aratis, yacimiento ubicado en Aranda de Duero.
-· País: España
-· Presenta: Manuel Pimentel.
-· Dirección: Manuel Navarro Espinosa, Manuel Pimentel.
-· Productora: La Nave del Tharsis, New Atlantis.</desc>
-	</programme>
-	<programme start="20261208080000 +0100" stop="20261208085000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Caminos de Santiago, entre el cielo y la tierra · Camino francés 3</title>
-    <desc>Documentales,Viajes | 2022 | TP | *5.8/10
-· Se inicia en el Bierzo para entrar en Galicia por O Cebreiro.
-· País: España
-· Dirección: Pepe Azpiroz, Sergio Cabrera.</desc>
-	</programme>
-	<programme start="20261208085000 +0100" stop="20261208093300 +0100" channel="La 2 Super Full HD 8k">
-    <title>Agrosfera T26 E817</title>
-    <desc>Entretenimiento,Magacín | 2026 | TP | *6.0/10
-· "Agrosfera" lleva la actualidad del campo y el mar a agricultores, ganaderos, pescadores y habitantes del medio rural.
-· País: España</desc>
-	</programme>
-	<programme start="20261208093300 +0100" stop="20261208095500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Reduce tu huella T3 · Doñana, el santuario de las aves</title>
-    <desc>Cultural/Educativo,Programa cultural | 2022 | TP | *5.8/10
-· Adela Úcar comienza la temporada en el Parque Nacional de Doñana. Este rico ecosistema se encuentra amenazado por el cambio climático y el estrés hídrico, aunque habitantes e investigadores luchan por paliar sus efectos.
-· País: España
-· Dirección: Nahúm Varas.</desc>
-	</programme>
-	<programme start="20261208095500 +0100" stop="20261208102900 +0100" channel="La 2 Super Full HD 8k">
-    <title>La aventura del saber</title>
-    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
-· Entrevistas y series documentales educativas sobre cultura y sociedad.
-· País: España
-· Dirección: Mara Peterssen, Lurdes Martín.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208102900 +0100" stop="20261208113600 +0100" channel="La 2 Super Full HD 8k">
-    <title>El día del señor</title>
-    <desc>Cultural/Educativo,Religión | 2026 | TP | *6.0/10
-· Programa religioso que retransmite la celebración de la eucaristía desde diferentes parroquias de toda España y un reportaje relacionado con la localidad, su patrimonio cultural, artístico, o de la festividad que se celebra en la liturgia.
-· País: España
-· Dirección: Juan Carlos Ramos.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208113600 +0100" stop="20261208120600 +0100" channel="La 2 Super Full HD 8k">
-    <title>Castillos de leyenda: Locura</title>
-    <desc>Documentales,Viajes | 2022 | TP | *6.6/10
-· Juana la Loca vivió encerrada en el castillo de La Mota.
-· País: España y Reino Unido
-· Productora: Radio Televisión Española (RTVE), Zona Mixta.</desc>
-	</programme>
-	<programme start="20261208120600 +0100" stop="20261208133700 +0100" channel="La 2 Super Full HD 8k">
-    <title>Coraje, sudor y pólvora</title>
-    <desc>Cine,Oeste | 1972 | +7 | *6.4/10
-· Un joven granjero que siempre ha deseado ser vaquero entabla amistad con un ganadero, que le emplea para conducir ganado por un largo viaje.
-· País: Estados Unidos
-· Dirección: Dick Richards.
-· Reparto: Bob Orrison, Lu Shoemaker, William O'Connell, Dennis Fimple, John Pearce, Gregory Sierra, Ted Gehring, Arthur Malet, Bo Hopkins, Gary Grimes, Geoffrey Lewis, Luke Askew, John McLiam, Billy Green Bush, Matt Clark, Anthony James, Raymond Guth, Wayne Sutherlin.
-· Guion: Dick Richards, Eric Bercovici, Gregory Prentiss.
-· Música: Jerry Goldsmith, Tom Scott.
-· Producción: Paul Helmick.
-· Productora: Paul Helmick, Jerry Bruckheimer, Twentieth Century Fox.</desc>
-	</programme>
-	<programme start="20261208133700 +0100" stop="20261208143400 +0100" channel="La 2 Super Full HD 8k">
-    <title>El cazador T8 E153</title>
-    <desc>Entretenimiento,Concurso | 2023 | TP
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
-· País: España
-· Presenta: Rodrigo Vázquez.
-· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261208143400 +0100" stop="20261208153500 +0100" channel="La 2 Super Full HD 8k">
-    <title>El cazador T8 E154</title>
-    <desc>Entretenimiento,Concurso | 2023 | TP
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
-· País: España
-· Presenta: Rodrigo Vázquez.
-· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261208153500 +0100" stop="20261208162400 +0100" channel="La 2 Super Full HD 8k">
-    <title>Saber y ganar T30 E678</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP
-· Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: ALICIA NAVARRO, LYDIA RODRÍGUEZ, RAÚL MOYA.
-· País: España
-· Dirección: Abigail Schaaff.</desc>
-	</programme>
-	<programme start="20261208162400 +0100" stop="20261208171800 +0100" channel="La 2 Super Full HD 8k">
-    <title>Perros salvajes: Los secretos del éxito</title>
-    <desc>Documentales,Naturaleza | 2022 | +7 | *6.0/10
-· En el desierto del Kalahari, en Botsuana, África, vive uno de los perros salvajes más oportunistas: el chacal de lomo negro. Siempre están al acecho, esperando que la buena suerte se cruce en su camino.
-· País: Reino Unido
-· Dirección: Gavin Maxwell.
-· Productora: BBC Birmingham.</desc>
-	</programme>
-	<programme start="20261208171800 +0100" stop="20261208174300 +0100" channel="La 2 Super Full HD 8k">
-    <title>La carrera por la vida: Aves rapaces</title>
-    <desc>Documentales,Naturaleza | 2015 | TP | *5.8/10
-· En este capítulo analizamos tres escenarios distintos de ataque y huída entre aves rapaces y sus presas. Una táctica de escape consiste en ascender más alto, otra es la velocidad horizontal, y en tercer lugar, darse la vuelta y lanzarse al agua.
-· País: Estados Unidos y República Checa
-· Dirección: Max Serio, Bettina Dalton.
-· Productora: Max Serio.</desc>
-	</programme>
-	<programme start="20261208174300 +0100" stop="20261208181000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La Costa Quebrada: Naturaleza entre las mareas</title>
-    <desc>Documentales,Naturaleza | 2025 | TP
-· Este documental recorre la belleza indómita de La Costa Quebrada, un tramo escarpado de la costa cantábrica del norte de España.
-· País: España</desc>
-	</programme>
-	<programme start="20261208181000 +0100" stop="20261208190500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Ingeniería Romana</title>
-    <desc>Documentales,Ciencia tecnología | 2015 | TP | *6.6/10
-· Una mirada nueva e interesante con el apoyo de las nuevas tecnologías y narrativas a la evidente herencia de la civilización romana en España.
-· País: España y Francia
-· Presenta: Pierre Alam.
-· Dirección: José Antonio Muñiz, Saafa Aboufares.
-· Productora: Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261208190500 +0100" stop="20261208195700 +0100" channel="La 2 Super Full HD 8k">
-    <title>Antiguas Superestructuras: El Coliseo</title>
-    <desc>Documentales,Ciencia tecnología | 2005 | TP | *5.2/10
-· Esta es la verdadera historia de la construcción del Coliseo. Para levantarlo, los romanos utilizaron tecnologías innovadoras.
-· País: Canadá, Estados Unidos y Reino Unido
-· Dirección: Lionel Langlade, Nicolas Brénéol, Marie Perrin.</desc>
-	</programme>
-	<programme start="20261208195700 +0100" stop="20261208204000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Trivial Pursuit T1 E47</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP | *5.8/10
-· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.
-· País: España
-· Presenta: Egoitz Txurruka.
-· Dirección: Álvaro Manzano.
-· Productora: Radio Televisión Española (RTVE), Patricia Flores.</desc>
-	</programme>
-	<programme start="20261208204000 +0100" stop="20261208213000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Trivial Pursuit T1 E48</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP | *6.0/10
-· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.
-· País: España
-· Presenta: Egoitz Txurruka.
-· Productora: Radio Televisión Española (RTVE), Patricia Flores.</desc>
-	</programme>
-	<programme start="20261208213000 +0100" stop="20261208220000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cifras y letras T3 E152</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP | *6.2/10
-· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
-· País: España
-· Presenta: Aitor Albizua.
-· Dirección: Alfredo Alcelay, Mikel Ciganda.
-· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
-	</programme>
-	<programme start="20261208220000 +0100" stop="20261208223500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cifras y letras T4 E463</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP
-· En la entrega de hoy, las cifras y las letras vuelven a ser las protagonistas. Dos concursantes se enfrentarán entre sí para superar en puntos a su rival, tras una primera ronda y cuatro intensos duelos.
-· País: España
-· Dirección: Alfredo Alcelay, Mikel Ciganda.
-· Productora: Juan Carlos Zaldívar.</desc>
-	</programme>
-	<programme start="20261208223500 +0100" stop="20261209004000 +0100" channel="La 2 Super Full HD 8k">
-    <title>El amor en su lugar</title>
-    <desc>Cine,Drama | 2021 | +7 | *6.4/10
-· En enero de 1942, un grupo de teatro formado por judíos representa una comedia musical en el gueto de Varsovia, donde más de 400.000 personas llevan un año confinados por los nazis.
-· País: España y Reino Unido
-· Dirección: Rodrigo Cortés.
-· Reparto: Clara Rugaard, Ferdia Walsh-Peelo, Valentina Bellè, Freya Parks, Dalit Streett Tejeda, Mark Ryder, Jack Roth.
-· Guion: Rodrigo Cortés, David Safier.
-· Música: Víctor Reyes.
-· Producción: Adrián Guerra, Núria Valls.
-· Productora: Nostromo Pictures.</desc>
 	</programme>
 	<programme start="20261209004000 +0100" stop="20261209013500 +0100" channel="La 2 Super Full HD 8k">
     <title>Carrero Blanco, las cuatro muertes del presidente E1</title>
@@ -10156,124 +10298,6 @@
 · País: Reino Unido
 · Presenta: Michael Portillo.</desc>
 	</programme>
-  <programme start="20261208005500 +0100" stop="20261208013500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984477.jpg" />
-    <country lang="pl">"Polska"</country>
-  </programme>
-  <programme start="20261208013500 +0100" stop="20261208015500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Wywiad z Miroslavem Klose</title>
-    <desc lang="pl">Wywiad z Miroslavem Klose, legendarnym napastnikiem i jednym z najlepszych strzelców w historii mundiali, w którym opowiada o karierze piłkarskiej oraz doświadczeniach zdobywanych dziś jako trener.</desc>
-    <category lang="pl">wywiad</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5561332.jpg" />
-  </programme>
-  <programme start="20261208015500 +0100" stop="20261208024500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Olympique Lyon - Między legendą a teraźniejszością</title>
-    <desc lang="pl">Olympique to jeden z najsłynniejszych klubów we Francji. Jego złota era przypadła na pierwszą dekadę XXI w., kiedy to siedmiokrotnie sięgnął po mistrzostwo Ligue 1. Twórcy przypominają tamte sukcesy.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984456.jpg" />
-  </programme>
-  <programme start="20261208024500 +0100" stop="20261208030000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsze gole Schalke 04</title>
-    <desc lang="pl">Barwy klubu FC Schalke 04 Gelsenkirchhen reprezentowało wielu snajperów, m.in. Klaus Fischer, Ebbe Sand, Kevin Kuranyi. W programie widzowie zobaczą najlepsze gole w historii drużyny z Gelsenkirchen.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261208030000 +0100" stop="20261208050000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: AS Roma - AC Monza</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6932954.jpg" />
-  </programme>
-  <programme start="20261208050000 +0100" stop="20261208055000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi napastnicy Bundesligi lat 90</title>
-    <desc lang="pl">Stefan Kuntz, Mario Basler, Fredi Bobic, Ulf Kirsten, Toni Polster i wielu innych zachwycało umiejętnościami w latach 90. W programie przyjrzymy się sylwetkom łowców bramek i najpiękniejszym golom.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261208055000 +0100" stop="20261208063000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi bramkarze Bundesligi lat 90</title>
-    <desc lang="pl">Biografie najlepszych bramkarzy lat 90., którzy zapisali się w historii niemieckiej ekstraklasy. Widzowie poznają życiorysy Olivera Kahna, Gabora Kiraly'a, Jensa Lehmanna czy Dirka Heynena.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6737167.jpg" />
-  </programme>
-  <programme start="20261208063000 +0100" stop="20261208070000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <sub-title lang="pl">San Siro</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
-  </programme>
-  <programme start="20261208070000 +0100" stop="20261208080000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Pierwszy tytuł Kloppa</title>
-    <desc lang="pl">Jürgen Klopp poprowadził Borussię Dortmund do mistrzostwa Bundesligi w sezonie 2010/2011. O sile zespołu stanowiło wówczas trzech Polaków: Robert Lewandowski, Jakub Błaszczykowski i Łukasz Piszczek.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
-  </programme>
-  <programme start="20261208080000 +0100" stop="20261208100000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Schalke 04 - Borussia Dortmund</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6900286.jpg" />
-  </programme>
-  <programme start="20261208100000 +0100" stop="20261208120000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: SS Lazio - Atalanta BC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
-  </programme>
-  <programme start="20261208120000 +0100" stop="20261208122000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">VfB Stuttgart</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261208122000 +0100" stop="20261208124000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">TSG Hoffenheim</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261208124000 +0100" stop="20261208130000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">Bayer 04 Leverkusen</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261208130000 +0100" stop="20261208150000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga portugalska - mecz: CD Santa Clara - FC Porto</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6550491.jpg" />
-  </programme>
-  <programme start="20261208150000 +0100" stop="20261208170000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261208170000 +0100" stop="20261208190000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: Frosinone Calcio - Inter Mediolan</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6576032.jpg" />
-  </programme>
-  <programme start="20261208190000 +0100" stop="20261208210000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Bayern Monachium - SC Paderborn 07</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
-  </programme>
-  <programme start="20261208210000 +0100" stop="20261208214000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
-    <country lang="pl">"Polska"</country>
-  </programme>
-  <programme start="20261208214000 +0100" stop="20261208234000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261208234000 +0100" stop="20261209001000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Ligue 1 Show</title>
-    <desc lang="pl">Magazyn poświęcony rozgrywkom ligi francuskiej. Prezentowane są w nim wywiady z zawodnikami, ligowe ciekawostki oraz zapowiedzi meczów z nadchodzącej kolejki.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6563929.jpg" />
-    <episode-num system="onscreen">E14</episode-num>
-  </programme>
   <programme start="20261209001000 +0100" stop="20261209005000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Podróż do świata Calcio</title>
     <sub-title lang="pl">AFC Bournemouth - Rossoneri z Wysp</sub-title>
@@ -10283,80 +10307,6 @@
   <programme start="20261209005000 +0100" stop="20261209013500 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Podróż do świata Calcio</title>
     <sub-title lang="pl">Dzień z Giacomo Caló</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261208010000 +0100" stop="20261208030000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga francuska - mecz: Olympique Marsylia - OGC Nice</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901286.jpg" />
-  </programme>
-  <programme start="20261208030000 +0100" stop="20261208034500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Moi bohaterowie</title>
-    <sub-title lang="pl">Joshua Kimmich</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6521733.jpg" />
-  </programme>
-  <programme start="20261208034500 +0100" stop="20261208042500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Legendy ligi niemieckiej</title>
-    <sub-title lang="pl">Lothar Matthaeus</sub-title>
-    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
-  </programme>
-  <programme start="20261208042500 +0100" stop="20261208050000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Birds of paradise</title>
-    <desc lang="pl">Filmowcy i dziennikarze zebrali ciekawostki dotyczące Bundesligi. Każdy znajdzie coś dla siebie, niemiecka liga bowiem to nie tylko sport, ale przedsięwzięcie dotykające różnych dziedzin życia.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
-  </programme>
-  <programme start="20261208050000 +0100" stop="20261208070000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: Bologna FC - AS Roma</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
-  </programme>
-  <programme start="20261208070000 +0100" stop="20261208090000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: RB Lipsk - 1. FSV Mainz 05</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6627772.jpg" />
-  </programme>
-  <programme start="20261208090000 +0100" stop="20261208110000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">RC Lens - Sekrety sukcesu</title>
-    <category lang="pl">reportaż</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6846046.jpg" />
-  </programme>
-  <programme start="20261208110000 +0100" stop="20261208130000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga francuska - mecz: Olympique Marsylia - OGC Nice</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901286.jpg" />
-  </programme>
-  <programme start="20261208130000 +0100" stop="20261208150000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Schalke 04 - Borussia Dortmund</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6900286.jpg" />
-  </programme>
-  <programme start="20261208150000 +0100" stop="20261208170000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: AC Milan - Parma Calcio 1913</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7044113.jpg" />
-  </programme>
-  <programme start="20261208170000 +0100" stop="20261208190000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Bayern Monachium - SC Paderborn 07</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
-  </programme>
-  <programme start="20261208190000 +0100" stop="20261208210000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261208210000 +0100" stop="20261208230000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: SS Lazio - Atalanta BC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
-  </programme>
-  <programme start="20261208230000 +0100" stop="20261208234000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
-    <country lang="pl">"Polska"</country>
-  </programme>
-  <programme start="20261208234000 +0100" stop="20261209001500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <sub-title lang="pl">Karty Panini</sub-title>
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
@@ -10372,174 +10322,6 @@
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
   </programme>
-  <programme start="20261208003000 -0600" stop="20261208010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mis Joyas</title>
-  </programme>
-  <programme start="20261208010000 -0600" stop="20261208013000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261208013000 -0600" stop="20261208020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261208020000 -0600" stop="20261208023000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261208023000 -0600" stop="20261208030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261208030000 -0600" stop="20261208033000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261208033000 -0600" stop="20261208040000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261208040000 -0600" stop="20261208041500 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Barras de ajuste</title>
-  </programme>
-  <programme start="20261208041500 -0600" stop="20261208043000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">RTC</title>
-  </programme>
-  <programme start="20261208043000 -0600" stop="20261208050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Inova</title>
-  </programme>
-  <programme start="20261208050000 -0600" stop="20261208060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Farmacias Similares</title>
-  </programme>
-  <programme start="20261208060000 -0600" stop="20261208070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
-  </programme>
-  <programme start="20261208070000 -0600" stop="20261208090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos AM</title>
-  </programme>
-  <programme start="20261208090000 -0600" stop="20261208110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261208110000 -0600" stop="20261208130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261208130000 -0600" stop="20261208140000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-  </programme>
-  <programme start="20261208140000 -0600" stop="20261208150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261208150000 -0600" stop="20261208163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al Extremo</title>
-  </programme>
-  <programme start="20261208163000 -0600" stop="20261208183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261208183000 -0600" stop="20261208203000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Exatlón México</title>
-  </programme>
-  <programme start="20261208203000 -0600" stop="20261208223000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">La granja VIP</title>
-  </programme>
-  <programme start="20261208223000 -0600" stop="20261208231500 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos noche</title>
-  </programme>
-  <programme start="20261208231500 -0600" stop="20261208233000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Buenas noches con Anna Lu</title>
-  </programme>
-  <programme start="20261208233000 -0600" stop="20261209003000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Los protagonistas</title>
-  </programme>
-	<programme start="20261208002500 +0100" stop="20261208014500 +0100" channel="La 1">
-    <title>El escondite T1 · Primera semifinal</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP | *6.4/10
-· Grison abre la casa de "El Escondite" a los seis primeros famosos.
-· País: España
-· Guion: Kaco Forns.</desc>
-	</programme>
-	<programme start="20261208014500 +0100" stop="20261208060000 +0100" channel="La 1">
-    <title>Noticias 24H</title>
-    <desc>Información,Informativo | 2021 | *6.2/10
-· Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.
-· País: España</desc>
-	</programme>
-	<programme start="20261208060000 +0100" stop="20261208075000 +0100" channel="La 1">
-    <title>Telediario Matinal</title>
-    <desc>Información,Informativo | 2023 | *6.0/10
-· Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.
-· País: España
-· Presenta: Sirun Demirjian, Lorena Baeza, Álex Barreiro.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208075000 +0100" stop="20261208103500 +0100" channel="La 1">
-    <title>La hora de La 1: La hora de la actualidad T10</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.4/10
-· Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.
-· País: España
-· Presenta: Silvia Intxaurrondo, Álex Barreiro, Aida Bao.
-· Dirección: Miguel Román, Silvia Intxaurrondo.
-· Productora: Javier Cruz.</desc>
-	</programme>
-	<programme start="20261208153000 +0100" stop="20261208153500 +0100" channel="La 1">
-    <title>Deportes 1</title>
-    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
-· Actualidad deportiva diaria nacional e internacional.
-· País: España
-· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
-	</programme>
-	<programme start="20261208153500 +0100" stop="20261208154000 +0100" channel="La 1">
-    <title>El tiempo</title>
-    <desc>Información,Meteorología | 2014 | TP | *6.2/10
-· Información sobre la previsión meteorológica de TVE.
-· País: España
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208154000 +0100" stop="20261208155000 +0100" channel="La 1">
-    <title>Informativo territorial 2</title>
-    <desc>Información,Informativo | 2023 | TP | *6.0/10
-· Espacio de emisión del informativo de cada centro territorial de TVE.
-· País: España</desc>
-	</programme>
-	<programme start="20261208155000 +0100" stop="20261208174500 +0100" channel="La 1">
-    <title>Directo al grano T3</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *5.8/10
-· Magacín conducido por Marta Flich y Martín Barreiro que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
-· País: España
-· Presenta: Marta Flich, Gonzalo Miró, Martín Barreiro.</desc>
-	</programme>
-	<programme start="20261208174500 +0100" stop="20261208183500 +0100" channel="La 1">
-    <title>Valle Salvaje T4</title>
-    <desc>Series,Telenovela | 2026 | +12 | *6.2/10
-· Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.
-· País: España
-· Dirección: Miguel Conde.
-· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marco Pernas, Sabela Arán, Marina Sabadell, Mari Paz Sayago, Miren Arrieta, Chechu Salgado.
-· Productora: Bambú Producciones, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261208183500 +0100" stop="20261208193500 +0100" channel="La 1">
-    <title>La Promesa T1</title>
-    <desc>Series,Drama | 2023 | +12 | *6.6/10
-· En 1913, una mujer, una venganza y una gran historia de amor.
-· País: España
-· Dirección: Miguel Conde.
-· Reparto: Manuel Regueiro, Teresa Quintero, Carmen Asecas, Celia Freijeiro, Joaquín Climent, María Castro, Eva Martín, Ana Garcés, Arturo Sancho.
-· Guion: Alberto Grondona, Benjamín Zafra, Juanma Ruiz.
-· Productora: Bambú Producciones, StudioCanal, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261208193500 +0100" stop="20261208202500 +0100" channel="La 1">
-    <title>Malas lenguas T3</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.2/10
-· Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
-· País: España
-· Dirección: Jesús Cintora.</desc>
-	</programme>
-	<programme start="20261208202500 +0100" stop="20261208205500 +0100" channel="La 1">
-    <title>Aquí la Tierra</title>
-    <desc>Entretenimiento,Magacín | 2025 | TP | *6.0/10
-· Jacob Petrus ofrece una original mirada sobre el territorio y sus habitantes a través de la meteorología. La divulgación y la información sobre el terreno conviven con el descubrimiento de la naturaleza y el medio ambiente.
-· País: España
-· Presenta: Jacob Petrus, Marc Santandreu.</desc>
-	</programme>
 	<programme start="20261209014500 +0100" stop="20261209044500 +0100" channel="La 1">
     <title>La noche en 24 horas</title>
     <desc>Información,Informativo | 2018 | *6.2/10
@@ -10595,192 +10377,6 @@
     <desc>Información,Informativo | 2021 | *6.2/10
 · Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.
 · País: España</desc>
-	</programme>
-	<programme start="20261208001500 +0100" stop="20261208020500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Grease</title>
-    <desc>Cine,Cine musical | 1978 | TP | *8.0/10
-· Dos jóvenes viven un amor de verano pero al coincidir en el instituto, él simula no concocer a la chica para no provocar las burlas de su pandilla.
-· País: Estados Unidos y Reino Unido
-· Dirección: Randal Kleiser.
-· Reparto: John Travolta, Olivia Newton-John, Stockard Channing, Jeff Conaway, Eve Arden, Barry Pearl, Jamie Donnelly.
-· Guion: Allan Carr, Bronte Woodard.
-· Música: Louis St. Louis, Jim Jacobs, Warren Casey, John Farrar, Bill Oakes, Barry Gibb.
-· Producción: Allan Carr, Robert Stigwood.
-· Productora: Paramount Pictures.</desc>
-	</programme>
-	<programme start="20261208020500 +0100" stop="20261208023500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Conciertos de Radio-3 T28 · Sara Roy</title>
-    <desc>Música,Concierto | 2026 | +7
-· Una joya en medio del ruido.
-· País: España</desc>
-	</programme>
-	<programme start="20261208023500 +0100" stop="20261208041000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Illargi Guztiak</title>
-    <desc>Cine,Terror | 2020 | +12 | *6.0/10
-· Bosques eternos y montañas nevadas. Es el último tercio del siglo XIX y en algún valle del norte de Navarra se viven los estertores de la última guerra carlista. Un proyectil destruye un hospicio.
-· País: España y Francia
-· Dirección: Igor Legarreta.
-· Reparto: David Maldonado Leal, Iñigo de la Iglesia, José María Muñoz López, Vincent Etchegaray, Xan Errotabehere, Javier Barandiaran.
-· Guion: Jon Sagalá, Igor Legarreta.
-· Música: Pascal Gaigne.
-· Producción: Ibon Cormenzana, Ignasi Estapé, David Naranjo, Koldo Zuazua.
-· Productora: Pris and Batty Films, Kowalski Films, Noodles Production, Arcadia Motion Pictures.</desc>
-	</programme>
-	<programme start="20261208041000 +0100" stop="20261208050500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Las rutas de Verónica T1 · Cádiz</title>
-    <desc>Ocio y Aficiones,Cocina | 2018 | TP | *6.0/10
-· Nahum Varas dirige este programa presentado por Verónica Zumalacárregui, quien nos enseña la gastronomia de las islas Canarias acercándose a sus gentes y mostrando los productos emblemáticos y recetarios de cada una de las islas.
-· País: España
-· Presenta: Verónica Zumalacárregui.
-· Dirección: Nahúm Varas, Jorge Torres.
-· Productora: Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261208050500 +0100" stop="20261208053000 +0100" channel="La 2 Super Full HD 8k">
-    <title>¡Qué animal! T5 · Domésticos I</title>
-    <desc>Ocio y Aficiones,Naturaleza | 2020 | TP | *6.0/10
-· Espacio en el que se descubren los secretos de la fauna y la flora de nuestro país.
-· País: España
-· Dirección: Elisabeth Anglarill.</desc>
-	</programme>
-	<programme start="20261208053000 +0100" stop="20261208063000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La aventura del saber</title>
-    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
-· Entrevistas y series documentales educativas sobre cultura y sociedad.
-· País: España
-· Dirección: Mara Peterssen, Lurdes Martín.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208064500 +0100" stop="20261208065500 +0100" channel="La 2 Super Full HD 8k">
-    <title>That's English</title>
-    <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
-· Programa divulgativo que ofrece un curso de inglés a distancia.
-· País: España
-· Dirección: Andrew Morgan.</desc>
-	</programme>
-	<programme start="20261208065500 +0100" stop="20261208071000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
-	</programme>
-	<programme start="20261208071000 +0100" stop="20261208073500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Pueblo de Dios</title>
-    <desc>Cultural/Educativo,Religión | 1982 | TP | *6.2/10
-· Programa religioso que ofrece reportajes sobre el trabajo que realizan ONG en Sudamérica.
-· País: España
-· Dirección: Antonio Montero, Julián Del Olmo.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208073500 +0100" stop="20261208080500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Yo soy de formación profesional</title>
-    <desc>Cultural/Educativo,Formación | 2025 | TP | *6.0/10
-· La Formación Profesional se ha convertido en una alternativa para quien quiere incorporarse al mercado laboral. Para todas esas personas que buscan una preparación técnica, existen gran variedad de especialidades.
-· País: España</desc>
-	</programme>
-	<programme start="20261208080500 +0100" stop="20261208085000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Grandes diseños de Suecia</title>
-    <desc>Documentales,Ciencia tecnología | 2020 | *6.0/10
-· El crítico de arquitectura Mark Isitt analiza varios diseños de principio a fin, además de conocer a la gente que construye casas extraordinarias en algunos de los paisajes más impresionantes de Suecia.
-· País: Suecia
-· Presenta: Mark Isitt.
-· Dirección: Cherie Tarighi, Sofia Wiklund.
-· Reparto: Volker Hanisch.
-· Productora: TV4 Sweden.</desc>
-	</programme>
-	<programme start="20261208093000 +0100" stop="20261208095500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Aquí hay trabajo</title>
-    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
-· Programa sobre el empleo, la seguridad y la última hora del mercado laboral.
-· País: España
-· Presenta: Antolín Romero, María José Molina.
-· Dirección: Antolín Romero.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208105500 +0100" stop="20261208110500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
-	</programme>
-	<programme start="20261208110500 +0100" stop="20261208120000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Las rutas de Ambrosio</title>
-    <desc>Ocio y Aficiones,Cocina | 2022 | TP | *6.2/10
-· Recorrido por la riqueza gastronómica y paisajística de España.
-· País: España
-· Presenta: Verónica Zumalacárregui, Gonzalo D'Ambrosio.
-· Dirección: Javier Jiménez, Nahúm Varas, Jorge Torres-Torres.
-· Guion: Diana Laffond.
-· Productora: Rosa Pérez Roa, Radio Televisión Española (RTVE), Rosa Pérez.</desc>
-	</programme>
-	<programme start="20261208120000 +0100" stop="20261208133000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cine</title>
-    <desc>· Programa por determinar...</desc>
-	</programme>
-	<programme start="20261208133000 +0100" stop="20261208143500 +0100" channel="La 2 Super Full HD 8k">
-    <title>El cazador</title>
-    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
-· País: España
-· Presenta: Ion Aramendi, Rodrigo Vázquez.
-· Productora: Radio Televisión Española (RTVE), Time Zone, S.L, Mediacrest.</desc>
-	</programme>
-	<programme start="20261208143500 +0100" stop="20261208153500 +0100" channel="La 2 Super Full HD 8k">
-    <title>El cazador</title>
-    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
-· País: España
-· Presenta: Ion Aramendi, Rodrigo Vázquez.
-· Productora: Radio Televisión Española (RTVE), Time Zone, S.L, Mediacrest.</desc>
-	</programme>
-	<programme start="20261208162500 +0100" stop="20261208172000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Gladiadores</title>
-    <desc>Documentales,Naturaleza | 2024 | TP | *6.0/10
-· Viaje a cuatro ecosistemas en el mundo donde los gladiadores salvajes, desde los animales más pequeños hasta los más grandes, luchan por la supervivencia.
-· País: Estados Unidos y Reino Unido
-· Dirección: Alex Hemingway, Amabel Adcock, Will Benson.
-· Reparto: Sean Bean.
-· Productora: Talesmith, Love Nature, Martin Williams.</desc>
-	</programme>
-	<programme start="20261208172000 +0100" stop="20261208175000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Tecnología animal</title>
-    <desc>Documentales,Naturaleza | 2021 | TP | *6.0/10
-· Esta serie investiga cómo podríamos aprovechar las capacidades únicas de adaptación de la naturaleza para revolucionar nuestro futuro.
-· País: Estados Unidos y Reino Unido
-· Productora: Beach House Pictures.</desc>
-	</programme>
-	<programme start="20261208175000 +0100" stop="20261208201500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Malas lenguas T3</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.2/10
-· Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
-· País: España
-· Dirección: Jesús Cintora.</desc>
-	</programme>
-	<programme start="20261208201500 +0100" stop="20261208204500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Sukha T2</title>
-    <desc>Entretenimiento,Magacín | 2026 | +7 | *6.0/10
-· Magacín diario con una amplia mirada al panorama cultural actual que gira sobre tres términos: felicidad, placer y bienestar, que son precisamente el significado de la palabra sánscrita 'sukha'.
-· País: España
-· Presenta: Pablo González Batista, Pablo Motos, Susana Castañón, Jerónimo Fernández.
-· Dirección: Miguel Alarte, Carmen Bergado, Miguel Ángel Hoyos.
-· Productora: Miguel Prieto, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261208204500 +0100" stop="20261208213000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Trivial Pursuit T1</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP | *6.0/10
-· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.
-· País: España
-· Presenta: Egoitz Txurruka.
-· Dirección: Alvaro Manzano.
-· Productora: Time Zone, S.L, Radio Televisión Española (RTVE), Patricia Flores.</desc>
-	</programme>
-	<programme start="20261208220500 +0100" stop="20261208223500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cifras y letras T3</title>
-    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
-· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
-· País: España
-· Presenta: Aitor Albizua.
-· Dirección: Alfredo Alcelay, Mikel Ciganda.
-· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
 	</programme>
 	<programme start="20261209002500 +0100" stop="20261209020500 +0100" channel="La 2 Super Full HD 8k">
     <title>Cine</title>
@@ -10956,63 +10552,6 @@
 · Dirección: Sergi Castelar.</desc>
 	</programme>
 	<programme start="20261210052500 +0100" stop="20261210053000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
-	</programme>
-	<programme start="20261208022500 +0100" stop="20261208052500 +0100" channel="La 1">
-    <title>La noche en 24 horas</title>
-    <desc>Información,Informativo | 2018 | *6.2/10
-· Informativo diario nocturno presentado por Marc Sala que ofrece un análisis profundo y plural de la actualidad de la jornada.
-· País: España
-· Presenta: Marc Sala.
-· Dirección: Marc Sala.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208052500 +0100" stop="20261208060000 +0100" channel="La 1">
-    <title>Noticias 24H</title>
-    <desc>Información,Informativo | 2021 | *6.2/10
-· Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.
-· País: España</desc>
-	</programme>
-	<programme start="20261208001000 +0100" stop="20261208025500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cine</title>
-    <desc>· Programa por determinar...</desc>
-	</programme>
-	<programme start="20261208025500 +0100" stop="20261208033000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Metrópolis T25/26</title>
-    <desc>Ocio y Aficiones,Espectáculo | 2025 | +12 | *6.0/10
-· Programa de cultura sobre los últimos lenguajes artísticos audiovisuales.
-· País: España
-· Dirección: Roberto Domingo, María Pallier.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261208033000 +0100" stop="20261208040000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Conciertos de Radio-3</title>
-    <desc>Música,Concierto | 2026 | +7 | *5.8/10
-· Programa musical que recoge la actuación en directo de algún cantante o grupo.
-· País: España
-· Dirección: Tomás Fernando Flores.</desc>
-	</programme>
-	<programme start="20261208040000 +0100" stop="20261208045500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Las rutas de Ambrosio</title>
-    <desc>Ocio y Aficiones,Cocina | 2022 | TP | *6.2/10
-· Recorrido por la riqueza gastronómica y paisajística de España.
-· País: España
-· Presenta: Verónica Zumalacárregui, Gonzalo D'Ambrosio.
-· Dirección: Javier Jiménez, Nahúm Varas, Jorge Torres-Torres.
-· Guion: Diana Laffond.
-· Productora: Rosa Pérez Roa, Radio Televisión Española (RTVE), Rosa Pérez.</desc>
-	</programme>
-	<programme start="20261208045500 +0100" stop="20261208052000 +0100" channel="La 2 Super Full HD 8k">
-    <title>En tren por Gran Bretaña</title>
-    <desc>Documentales,Viajes | 2018 | TP | *6.0/10
-· Michael Portillo viaja por las redes ferroviarias de Gran Bretaña, Irlanda y la Isla de Man, con una copia de la Guía de Bradshaw de la década de 1840, comparando cómo los diferentes destinos han cambiado desde la época victoriana.
-· País: Reino Unido
-· Presenta: Michael Portillo.</desc>
-	</programme>
-	<programme start="20261208052000 +0100" stop="20261208053000 +0100" channel="La 2 Super Full HD 8k">
     <title>La 2 express</title>
     <desc>Entretenimiento | 2019 | TP | *6.0/10
 · En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.

@@ -800,4 +800,3 @@ Kanal Zero TV,Kanal Zero TV,http://epg.ovh/logo/Kanal+Zero+TV.png
 Clubland TV,Clubland TV,http://epg.ovh/logo/Clubland+TV.png
 Show TV,Show TV,http://epg.ovh/logo/Show+TV.png
 Red Carpet,Red Carpet,http://epg.ovh/logo/Red+Carpet.png
-Eleven Extra,Eleven Extra,http://epg.ovh/logo/Eleven+Extra.png
